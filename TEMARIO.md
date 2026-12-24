@@ -6,7 +6,7 @@ Cada semana enlaza su tema en la página y sus presentaciones cuando ya están p
 
 | Semana | Fechas | Unidad | Tema | Práctica o entregable | Página | Presentaciones |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | 11 al 16 feb | U1 | 1.1 Documentación como código y primer diagrama en texto | P0 | [Documentación como código](https://jgdiaz19.github.io/pds-2027-FJ/#documentacion-como-codigo) | pendiente |
+| 0 | 11 al 16 feb | U1 | 1.1 Documentación como código y primer diagrama en texto | P0 | [Documentación como código](https://jgdiaz19.github.io/pds-2027-FJ/#documentacion-como-codigo) | [semana-00](https://jgdiaz19.github.io/pds-2027-FJ/diapositivas/semana-00.html) ([PDF](https://jgdiaz19.github.io/pds-2027-FJ/diapositivas/semana-00.pdf)) |
 | 1 | 18 al 25 feb | U1 | 1.2 Definición de diseño de software: decisiones y alternativas | P1 · Reporte 1 | [Qué es diseñar software](https://jgdiaz19.github.io/pds-2027-FJ/#que-es-disenar) | pendiente |
 | 2 | 1 al 4 mar | U1 | 1.3 El proceso de diseño y el método ICONIX | P2 | [El método ICONIX](https://jgdiaz19.github.io/pds-2027-FJ/#metodo-iconix) | pendiente |
 | 3 | 8 al 11 mar | U1 | 1.4 Modelos: definición, finalidad, clasificación y representación de conocimiento | P3 · Reporte 2 | [Modelos](https://jgdiaz19.github.io/pds-2027-FJ/#modelos) | pendiente |
